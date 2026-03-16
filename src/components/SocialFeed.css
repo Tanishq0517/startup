@@ -1,0 +1,399 @@
+.social-feed {
+  width: 375px;
+  max-width: 100vw;
+  min-height: 100vh;
+  background: #fefefe;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  color: #111;
+  overflow-x: hidden;
+}
+
+.sf-status-bar {
+  height: 44px;
+  background: #ffd9c7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.sf-status-icons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sf-signal {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.sf-signal span {
+  width: 3px;
+  background: #111;
+  border-radius: 1px;
+  display: block;
+}
+
+.sf-signal span:nth-child(1) {
+  height: 4px;
+}
+
+.sf-signal span:nth-child(2) {
+  height: 6px;
+}
+
+.sf-signal span:nth-child(3) {
+  height: 8px;
+}
+
+.sf-signal span:nth-child(4) {
+  height: 10px;
+}
+
+.sf-wifi svg {
+  width: 16px;
+  height: 12px;
+  fill: #111;
+}
+
+.sf-battery {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.sf-battery-body {
+  width: 24px;
+  height: 12px;
+  border: 1.5px solid #111;
+  border-radius: 2px;
+  position: relative;
+}
+
+.sf-battery-level {
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  width: 18px;
+  height: 8px;
+  background: #111;
+  border-radius: 1px;
+}
+
+.sf-battery-tip {
+  width: 2px;
+  height: 6px;
+  background: #111;
+  border-radius: 0 1px 1px 0;
+}
+
+.sf-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+}
+
+.sf-brand {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.sf-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sf-icon-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 1px solid #111;
+  background: transparent;
+  font-size: 18px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.sf-record {
+  border: none;
+  background: transparent;
+}
+
+.sf-record span {
+  display: block;
+  width: 24px;
+  height: 14px;
+  border-radius: 8px;
+  border: 2px solid #111;
+  position: relative;
+}
+
+.sf-record span::after {
+  content: '';
+  position: absolute;
+  right: 4px;
+  top: 3px;
+  width: 6px;
+  height: 6px;
+  background: #111;
+  border-radius: 50%;
+}
+
+.sf-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 2px #111;
+}
+
+.sf-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sf-stories {
+  display: flex;
+  gap: 12px;
+  padding: 0 16px 12px;
+}
+
+.sf-story {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  position: relative;
+}
+
+.sf-story.outlined {
+  background: transparent;
+  border: 2px solid #7c7c7c;
+}
+
+.sf-story.filled {
+  background: #d0d0d0;
+}
+
+.sf-tabs {
+  display: flex;
+  gap: 16px;
+  padding: 0 16px 12px;
+}
+
+.sf-tab {
+  border: none;
+  background: none;
+  font-size: 14px;
+  color: #333;
+  position: relative;
+  padding: 4px 0;
+  cursor: pointer;
+}
+
+.sf-tab.active {
+  font-weight: 700;
+  color: #5a4b92;
+}
+
+.sf-tab.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 3px;
+  background: #5a4b92;
+  border-radius: 2px;
+}
+
+.sf-hero-card {
+  width: calc(100% - 32px);
+  margin: 0 auto 20px;
+  height: 420px;
+  border-radius: 22px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.sf-hero-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(0, 0, 0, 0.55) 100%);
+}
+
+.sf-card-content {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sf-card-content h1 {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.sf-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sf-meta-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sf-meta-dot {
+  width: 12px;
+  height: 12px;
+  background: #5b5bff;
+  border-radius: 50%;
+}
+
+.sf-meta-name {
+  display: block;
+  font-weight: 700;
+}
+
+.sf-meta-role {
+  display: block;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.sf-meta-stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.sf-meta-stats span {
+  white-space: nowrap;
+}
+
+.sf-section {
+  padding: 18px 0 90px;
+  position: relative;
+}
+
+.sf-section-inner {
+  padding: 0 16px;
+}
+
+.sf-section h2 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+
+.sf-section-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.sf-small-card {
+  position: relative;
+  height: 180px;
+  border-radius: 16px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.sf-small-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+.sf-small-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #fff;
+  gap: 8px;
+  z-index: 1;
+}
+
+.sf-small-overlay p {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.sf-meta-stats.compact {
+  gap: 8px;
+  font-size: 10px;
+}
+
+.sf-bottom-nav {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 18px;
+  background: #f1f1f1;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 10px 12px;
+  backdrop-filter: blur(6px);
+}
+
+.sf-bottom-nav button {
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.sf-bottom-nav button.active {
+  color: #111;
+}
+
+@media (max-width: 420px) {
+  .sf-hero-card {
+    height: 360px;
+  }
+
+  .sf-card-content h1 {
+    font-size: 24px;
+  }
+}
